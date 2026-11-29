@@ -14,6 +14,6 @@ Uses [ESP Web Tools](https://esphome.github.io/esp-web-tools/) which uses [Web S
 ></script>
 
 <p>
-  <esp-web-install-button manifest="assets/firmware/e1004/manifest.json?nocache=123" ></esp-web-install-button>
+  <esp-web-install-button manifest={{"/assets/firmware/e1004/manifest.json?nocache=123" | relative_url }} ></esp-web-install-button>
 </p>
 

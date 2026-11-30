@@ -42,6 +42,7 @@ sequence:
             set_schedule_action: '{{ "esphome." + action_prefix + "_set_schedule" }}'
             index: '{{ repeat.index }}'
             api_connection_entity: '{{ device_entities(epaper_device) | select("match", ".*_api_connection") | first }}'
+            wake_timer_type_entity: '{{ device_entities(epaper_device) | select("match", ".*_wake_timer_type") | first }}'
             json_schedule: >-
               {% set count = epaper_devices | length %}
               {% set ns0 = namespace(days=[]) %}
@@ -69,3 +70,10 @@ sequence:
         - action: '{{ set_schedule_action }}'
           data:
             schedule: '{{ json_schedule }}'
+        - action: select.select_option
+          metadata: {}
+          target:
+            entity_id: '{{ wake_timer_type_entity }}'
+          data:
+            option: Schedule
+

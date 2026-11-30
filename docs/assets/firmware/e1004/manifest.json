@@ -1,6 +1,6 @@
 {
   "name": "Stebbins.ePaperDisplay",
-  "version": "26.11.25.0",
+  "version": "26.11.29.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
@@ -8,17 +8,17 @@
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "latest/poster-seeed-e1004-firmware.ota.bin",
-        "md5": "d15d7e7d2a70bad4ec3f2f12caa0d036",
-        "sha256": "4a854f26b416cb679b8319f3044d428696cd8485f2dd41eb8f6b9b627c9172c2",
+        "md5": "b8b699a1d6e547cbda968b25269b5e23",
+        "sha256": "91cdc7df4516c339361d7194ba2c2e213daa5cafb5feeb43f913b7c7b5152f30",
         "summary": "",
-        "release_url": "https://github.com/jstebbins/esphome-Spectra6-ePaper/releases/tag/26.11.25.0"
+        "release_url": "https://github.com/jstebbins/esphome-Spectra6-ePaper/releases/tag/26.11.29.0"
       },
       "parts": [
         {
           "path": "latest/poster-seeed-e1004-firmware.factory.bin",
           "offset": 0,
-          "md5": "52fd1ecdedec4b32395241cdd49099ee",
-          "sha256": "a7dbfabeb94ccef238036b7501540ab4d4aad0c0e15cf5d08647623ffb9d285b"
+          "md5": "4137ad638ecbef9ca5f633e476a64a05",
+          "sha256": "3d02130b82b141990cb61d4875edfef5de0d18f2daaf04780d5e01844629e552"
         }
       ]
     }

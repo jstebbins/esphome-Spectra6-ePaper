@@ -12,7 +12,7 @@ permalink: /device/
 ## Device Entities
 ### Controls
 
-All controls are backed up to NVS. So be mindful of flash wear.
+<span style="color:red">All controls are backed up to NVS. So be mindful of flash wear.</span>
 
 - Activity Timeout: Number in minutes
     - When a button is pressed on the device, sleep will be prevented for this amount of time

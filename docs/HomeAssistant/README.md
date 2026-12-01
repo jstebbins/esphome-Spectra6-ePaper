@@ -20,7 +20,7 @@ User inputs to the blueprint are:
 - Play/Pause Entity (Optional)
     - This entity (if provided) pauses the slideshow. For example, you could connect a presence sensor here and only update the displays when presence is detected.
 - ePaper Devices (Multiple)
-    - These are the devices that images will be displayed on. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here. This ensures they have to required entities.
+    - These are the devices that images will be displayed on. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here.
 - Randomize Images (default On)
     - Picks a random image from the file list for each update
 - Current Image Index (Optional)
@@ -38,7 +38,7 @@ This script uses a HomeAssistant schedule to populate the schedules of a collect
 User inputs to the script are:
 
 - ePaper Devices (Multiple)
-    - These are the devices that images will be displayed on. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here. This ensures they have to required entities.
+    - The schedule will be partitioned out to these are the devices. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here.
 - Schedule
     - A HomeAssistant schedule helper. The `from` time of each schedule entry specifies a wake-up time for a device.
 
@@ -56,7 +56,7 @@ Waits for a collection of ePaper devices to wake from sleep and performs a firmw
 User inputs to the script are:
 
 - ePaper Devices (Multiple)
-    - These are the devices that images will be displayed on. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here. This ensures they have to required entities.
+    - These devices will be updated. Only devices with `manufacturer` `Stebbins` and `model` `ePaperDisplay` are permitted here.
 
 ## File List REST Sensor
 The file list sensor is a REST sensor that provides information required by the above blueprint. The sensor fetches a JSON dictionary index of files. The JSON index is created with [Make JSON Index]({{ "/tools/#make-json-index" | relative_url }}).

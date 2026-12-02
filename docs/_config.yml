@@ -71,3 +71,7 @@ menu:
     url:   /device/#self-hosting-firmware
   - title: Install Firmware
     url:   /install/
+  - title: Discussions
+    url:   https://github.com/jstebbins/esphome-Spectra6-ePaper/discussions
+  - title: Bugs
+    url:   https://github.com/jstebbins/esphome-Spectra6-ePaper/issues
